@@ -1,0 +1,1 @@
+{"nodes": [{"id": "autotype_heuristics", "label": "Heuristics", "file_type": "code", "source_file": "internal/review/autotype/config.go"}], "edges": [{"source": "autotype_heuristics", "target": "autotype_anymatch", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/review/autotype/config.go"}], "hyperedges": []}

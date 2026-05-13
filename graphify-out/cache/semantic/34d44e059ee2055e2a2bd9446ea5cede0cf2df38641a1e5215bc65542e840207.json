@@ -1,0 +1,1 @@
+{"nodes": [{"id": "hook_installhookcmd", "label": "installHookCmd", "file_type": "code", "source_file": "cmd/roborev/hook.go"}], "edges": [{"source": "hook_installhookcmd", "target": "internal_git_getreporoot", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/hook.go"}], "hyperedges": []}

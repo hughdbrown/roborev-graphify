@@ -1,0 +1,1 @@
+{"nodes": [{"id": "session_writer_sessioncapturewriter", "label": "SessionCaptureWriter", "file_type": "code", "source_file": "internal/agent/session_writer.go"}], "edges": [], "hyperedges": []}

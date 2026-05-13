@@ -1,0 +1,1 @@
+{"nodes": [{"id": "tui_renderlogview", "label": "renderLogView", "file_type": "code", "source_file": "cmd/roborev/tui/render_log.go"}], "edges": [{"source": "tui_renderlogview", "target": "tui_model", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/tui/render_log.go"}], "hyperedges": []}

@@ -1,0 +1,1 @@
+{"nodes": [], "edges": [{"source": "worktree_worktree", "target": "testenv_runisolatedmain", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/worktree/worktree_test.go"}], "hyperedges": []}

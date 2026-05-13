@@ -1,0 +1,1 @@
+{"nodes": [{"id": "daemon_client_oapi_codegen_config", "label": "daemon_client oapi-codegen config", "file_type": "code", "source_file": "internal/daemon_client/oapi-codegen.yaml", "source_location": null, "source_url": null, "captured_at": null, "author": null, "contributor": null}], "edges": [], "hyperedges": []}

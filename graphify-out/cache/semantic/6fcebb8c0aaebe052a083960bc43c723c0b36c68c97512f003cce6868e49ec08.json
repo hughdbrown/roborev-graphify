@@ -1,0 +1,1 @@
+{"nodes": [{"id": "handlers_msg_handlejobsmsg", "label": "handleJobsMsg", "file_type": "code", "source_file": "cmd/roborev/tui/handlers_msg.go"}, {"id": "handlers_msg_handlelogoutputmsg", "label": "handleLogOutputMsg", "file_type": "code", "source_file": "cmd/roborev/tui/handlers_msg.go"}], "edges": [], "hyperedges": []}

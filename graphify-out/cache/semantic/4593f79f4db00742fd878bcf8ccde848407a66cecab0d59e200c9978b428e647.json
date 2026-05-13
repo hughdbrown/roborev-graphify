@@ -1,0 +1,1 @@
+{"nodes": [{"id": "storage_verdict", "label": "storage/verdict.go", "file_type": "code", "source_file": "internal/storage/verdict.go"}, {"id": "storage_parseverdict", "label": "ParseVerdict", "file_type": "code", "source_file": "internal/storage/verdict.go"}], "edges": [], "hyperedges": []}

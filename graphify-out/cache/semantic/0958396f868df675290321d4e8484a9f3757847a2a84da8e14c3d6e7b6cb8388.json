@@ -1,0 +1,1 @@
+{"nodes": [{"id": "ghaction_ghactioncmd", "label": "ghActionCmd", "file_type": "code", "source_file": "cmd/roborev/ghaction.go"}], "edges": [{"source": "ghaction_ghactioncmd", "target": "resolveworkflowconfig", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/ghaction.go"}], "hyperedges": []}

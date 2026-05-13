@@ -1,0 +1,1 @@
+{"nodes": [{"id": "postcommit_postcommitcmd", "label": "postCommitCmd", "file_type": "code", "source_file": "cmd/roborev/postcommit.go"}], "edges": [{"source": "postcommit_postcommitcmd", "target": "internal_git_getreporoot", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/postcommit.go"}], "hyperedges": []}

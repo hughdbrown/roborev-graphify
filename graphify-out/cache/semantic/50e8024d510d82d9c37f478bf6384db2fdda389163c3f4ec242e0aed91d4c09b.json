@@ -1,0 +1,1 @@
+{"nodes": [{"id": "agent_spec_agentspec", "label": "agentSpec", "file_type": "code", "source_file": "internal/agent/spec.go"}], "edges": [{"source": "agent_spec_agentspec", "target": "agent_codex_codexagent", "relation": "references", "confidence": "INFERRED", "confidence_score": 0.9, "source_file": "internal/agent/spec.go"}], "hyperedges": []}

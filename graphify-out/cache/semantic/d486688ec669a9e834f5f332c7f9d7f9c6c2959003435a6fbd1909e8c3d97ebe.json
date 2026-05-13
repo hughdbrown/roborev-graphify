@@ -1,0 +1,1 @@
+{"nodes": [{"id": "internal_daemon_daemonendpoint", "label": "DaemonEndpoint", "file_type": "code", "source_file": "internal/daemon/endpoint.go"}, {"id": "daemon_endpoint", "label": "Daemon Endpoint", "file_type": "code", "source_file": "internal/daemon/endpoint.go"}], "edges": [], "hyperedges": []}

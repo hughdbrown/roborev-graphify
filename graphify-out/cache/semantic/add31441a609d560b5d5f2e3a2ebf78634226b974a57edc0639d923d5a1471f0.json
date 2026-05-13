@@ -1,0 +1,1 @@
+{"nodes": [{"id": "session_writer_test_testsessioncapturewriter_stopsbufferingaftercapture", "label": "TestSessionCaptureWriter_StopsBufferingAfterCapture", "file_type": "code", "source_file": "internal/agent/session_writer_test.go"}], "edges": [], "hyperedges": []}

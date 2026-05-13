@@ -1,0 +1,1 @@
+{"nodes": [{"id": "tui_cmd_tuicmd", "label": "tuiCmd", "file_type": "code", "source_file": "cmd/roborev/tui_cmd.go"}], "edges": [{"source": "tui_cmd_tuicmd", "target": "daemon_lifecycle_ensuredaemon", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/tui_cmd.go"}], "hyperedges": []}

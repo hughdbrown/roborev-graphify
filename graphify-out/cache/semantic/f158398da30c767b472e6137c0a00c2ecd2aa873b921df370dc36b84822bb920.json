@@ -1,0 +1,1 @@
+{"nodes": [{"id": "min_severity_go", "label": "min_severity.go", "file_type": "code", "source_file": "internal/storage/min_severity.go"}], "edges": [{"source": "min_severity_go", "target": "min_severity_go", "relation": "references", "confidence": "INFERRED", "confidence_score": 0.9, "source_file": "internal/storage/min_severity.go"}], "hyperedges": []}

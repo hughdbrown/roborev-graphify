@@ -1,0 +1,1 @@
+{"nodes": [{"id": "tui_renderfilterview", "label": "renderFilterView", "file_type": "code", "source_file": "cmd/roborev/tui/render_filter.go"}], "edges": [{"source": "tui_renderfilterview", "target": "tui_model", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/tui/render_filter.go"}], "hyperedges": []}

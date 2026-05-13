@@ -1,0 +1,1 @@
+{"nodes": [{"id": "prompt_buildinsightsprompt", "label": "BuildInsightsPrompt", "file_type": "code", "source_file": "internal/prompt/insights.go"}], "edges": [], "hyperedges": []}

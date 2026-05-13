@@ -1,0 +1,1 @@
+{"nodes": [{"id": "storage_getsummary", "label": "GetSummary", "file_type": "code", "source_file": "internal/storage/summary.go"}], "edges": [{"source": "storage_getsummary", "target": "storage_db", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/storage/summary.go"}], "hyperedges": []}

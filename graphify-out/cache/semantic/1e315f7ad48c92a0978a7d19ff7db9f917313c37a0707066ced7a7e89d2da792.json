@@ -1,0 +1,1 @@
+{"nodes": [{"id": "insights_insightscmd", "label": "insightsCmd", "file_type": "code", "source_file": "cmd/roborev/insights.go"}], "edges": [{"source": "insights_insightscmd", "target": "runinsights", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/insights.go"}], "hyperedges": []}

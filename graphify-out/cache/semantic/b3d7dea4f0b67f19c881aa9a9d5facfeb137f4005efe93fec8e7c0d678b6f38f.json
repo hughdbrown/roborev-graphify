@@ -1,0 +1,1 @@
+{"nodes": [{"id": "config_keyval_go", "label": "config/keyval.go", "file_type": "code", "source_file": "internal/config/keyval.go"}], "edges": [{"source": "config_keyval_go", "target": "config_config", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/config/keyval.go"}], "hyperedges": []}

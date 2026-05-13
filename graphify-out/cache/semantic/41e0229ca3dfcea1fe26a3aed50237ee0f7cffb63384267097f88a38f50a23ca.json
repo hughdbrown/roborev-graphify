@@ -1,0 +1,1 @@
+{"nodes": [], "edges": [{"source": "ghaction_generate", "target": "ghaction_ghaction_test_testgenerate", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/ghaction/ghaction_test.go"}], "hyperedges": []}

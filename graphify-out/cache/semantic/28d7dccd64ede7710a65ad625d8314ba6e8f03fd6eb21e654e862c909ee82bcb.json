@@ -1,0 +1,1 @@
+{"nodes": [{"id": "prompt_templatecontext", "label": "TemplateContext", "file_type": "code", "source_file": "internal/prompt/template_context.go"}], "edges": [], "hyperedges": []}

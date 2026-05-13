@@ -1,0 +1,1 @@
+{"nodes": [{"id": "storage_getreviewbyjobid", "label": "GetReviewByJobID", "file_type": "code", "source_file": "internal/storage/reviews.go"}], "edges": [{"source": "storage_getreviewbyjobid", "target": "storage_reviewjob", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/storage/reviews.go"}], "hyperedges": []}

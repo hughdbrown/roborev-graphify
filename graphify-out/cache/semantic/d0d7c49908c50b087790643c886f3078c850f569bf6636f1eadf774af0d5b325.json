@@ -1,0 +1,1 @@
+{"nodes": [{"id": "agent_acp_client_files_readtextfilewindow", "label": "readTextFileWindow", "file_type": "code", "source_file": "internal/agent/acp_client_files.go"}, {"id": "agent_acp_client_files_writetextfileatomically", "label": "writeTextFileAtomically", "file_type": "code", "source_file": "internal/agent/acp_client_files.go"}], "edges": [], "hyperedges": []}

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "github_repo_ops_listopenpullrequests", "label": "Client.ListOpenPullRequests", "file_type": "code", "source_file": "internal/github/repo_ops.go"}], "edges": [], "hyperedges": []}

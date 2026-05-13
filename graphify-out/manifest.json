@@ -1,0 +1,1770 @@
+{
+  "/Users/hughbrown/workspace/hughdbrown/roborev/e2e_test.go": {
+    "mtime": 1777138883.747155,
+    "hash": "ce42a9ccac33574aaeaa8a983f3e04f8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/testmain_test.go": {
+    "mtime": 1773382192.9838417,
+    "hash": "42c4eb85ad33d30e657e045e0c98fcc8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/refine_integration_test.go": {
+    "mtime": 1773382192.946728,
+    "hash": "4ca649e56dfdd72deaf789f7e2526ad8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/processcheck_common_test.go": {
+    "mtime": 1773382192.9461856,
+    "hash": "6666659e7ed307f726f7f1044958b610"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/ghaction_test.go": {
+    "mtime": 1774500555.898193,
+    "hash": "42ca15aceb413a660bcbf4fc0b5534b8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui_cmd.go": {
+    "mtime": 1773882087.9772246,
+    "hash": "86b83373bd3c6edf5557ec6f9e751ba5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/skills.go": {
+    "mtime": 1773382192.9482827,
+    "hash": "337db780a843c372e7afab461630525e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/config_cmd_test.go": {
+    "mtime": 1777924697.8149745,
+    "hash": "7f52e19c5da7d98246f883b8f61ba741"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/init_cmd.go": {
+    "mtime": 1773382192.9438968,
+    "hash": "8ede55e6eb79e5712c0425b27f15b8d9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/fix_session_test.go": {
+    "mtime": 1777994025.4240181,
+    "hash": "6d81eb2075a503c36db9382d4c2507fb"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/env.go": {
+    "mtime": 1773382192.9420195,
+    "hash": "89424492e71235c3508357a808de0d4d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/version.go": {
+    "mtime": 1773382192.9549825,
+    "hash": "732e4ee1fd428dda5d76f6d9836a3b52"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/list.go": {
+    "mtime": 1773882087.9690619,
+    "hash": "6d9ca8e5b2f7ce134841b0b776cbed94"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/comment_test.go": {
+    "mtime": 1773382192.9406404,
+    "hash": "229e2cd8038a20e5a691403c9b705977"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/config_cmd.go": {
+    "mtime": 1773382192.9412117,
+    "hash": "82d5df3281d5bf7fe55fa6ffe1848db4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/comment.go": {
+    "mtime": 1773882087.967241,
+    "hash": "f3af8fe7eba629c8f431792d6bfe746f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/fix_test.go": {
+    "mtime": 1778028819.724695,
+    "hash": "65512e4341946ffafd2173850b0ed85f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/compact_test.go": {
+    "mtime": 1775433381.3077526,
+    "hash": "1028a0cae08089b12cc6bbd7f1a47d1f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/check_agents.go": {
+    "mtime": 1773382192.9400475,
+    "hash": "a11763a24bf0e44541285cbb4f9d98f0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/hook_integration_test.go": {
+    "mtime": 1773382192.9436376,
+    "hash": "548eb4c99c17fcf88c99b3e490548d28"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/local_review_integration_test.go": {
+    "mtime": 1773747592.1270885,
+    "hash": "9ee4a9d41d0f3b0352a46b6b906cee34"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/run.go": {
+    "mtime": 1774570557.8579159,
+    "hash": "1240ebf7606dec6064baca2b2e16aa49"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/show.go": {
+    "mtime": 1775433381.3087406,
+    "hash": "a2698b4d7f15d428e2f68d8b3c8d2692"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/remap_test.go": {
+    "mtime": 1773382192.947096,
+    "hash": "7367540f0904fcbff63f6bc76d9820b9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/job_helpers_test.go": {
+    "mtime": 1774570557.8575218,
+    "hash": "7404eab43d3a1353a3570dd990798a9b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/sync.go": {
+    "mtime": 1773882087.9716022,
+    "hash": "50d0827b515e41a531fc2028c47d6ba5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/analyze_test.go": {
+    "mtime": 1776877538.2875175,
+    "hash": "75ee7be7e1eaf2d905861dcfee65876a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/update.go": {
+    "mtime": 1773747592.1285737,
+    "hash": "8ecc87c1d3948bbee38eb34fc2fc31c4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/remap.go": {
+    "mtime": 1773882087.9699833,
+    "hash": "c46fe39a25afdea17844ceb84da7c1f9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/review.go": {
+    "mtime": 1777924697.815991,
+    "hash": "8f3d6d5b3b35e095cce45f476c9273b9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/fix_session.go": {
+    "mtime": 1777994025.4239068,
+    "hash": "725120b9360f1f27765803b0618c0d6a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/daemon_lifecycle.go": {
+    "mtime": 1773882087.9679618,
+    "hash": "35085627496773233121d26300a08120"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/main_test_helpers_test.go": {
+    "mtime": 1773882087.9693599,
+    "hash": "99d1bb8cd5fb87017ea3d5629abea295"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/job_helpers.go": {
+    "mtime": 1774570557.8574233,
+    "hash": "673cbc7466fcfad32a13a35c6b4d91b6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/stream.go": {
+    "mtime": 1773882087.9711516,
+    "hash": "1a3b57099f67ac008c27fe97dd1de987"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/backfill_tokens.go": {
+    "mtime": 1773882087.9668992,
+    "hash": "8b1ab38d1b84f20e07135119d5168dbc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/daemon_client.go": {
+    "mtime": 1774570557.8572762,
+    "hash": "b04385382131202453636756ff784440"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/ci_test.go": {
+    "mtime": 1775072431.207015,
+    "hash": "123c45d53040ca806f878d17d27391cb"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/postcommit.go": {
+    "mtime": 1773882087.96963,
+    "hash": "0162965870d8f75f74580e9a15bb275a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/refine.go": {
+    "mtime": 1777924697.81548,
+    "hash": "13fbeb51c1f6b6ea49ffefbda82b2fef"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/status_test.go": {
+    "mtime": 1778690533.549292,
+    "hash": "9cf23a180cb9c35b4cb9547b005f56e0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/compact.go": {
+    "mtime": 1775407524.6729038,
+    "hash": "decfc5eb46ad053e90b342359164d194"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/hook.go": {
+    "mtime": 1773382192.9435384,
+    "hash": "afa3b16910095fff82c218356d6af28c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/daemon_cmd.go": {
+    "mtime": 1777138883.7460253,
+    "hash": "eb7d9ccad11e989131547c18aa34921c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/insights_test.go": {
+    "mtime": 1774365086.8865776,
+    "hash": "c39ac04fbe50d7638d12960a45600d66"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/log_cmd_test.go": {
+    "mtime": 1773882087.9691641,
+    "hash": "61ffa31831d09d3afdbde4e6186a26e9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/wait.go": {
+    "mtime": 1773882087.977419,
+    "hash": "c3224673c70eaa964d974d52b30ea2f4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/ci.go": {
+    "mtime": 1775615381.8520317,
+    "hash": "88280eb4a6a3048e4d909fa272bc92c1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/daemon_lifecycle_test.go": {
+    "mtime": 1773382192.941964,
+    "hash": "fd9a5cc68f6b26fc2f5059c509a7e8ee"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/integration_test_helpers.go": {
+    "mtime": 1773382192.9439585,
+    "hash": "05623be24dc98295b77a9009c779d000"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/processcheck_unix.go": {
+    "mtime": 1773382192.946236,
+    "hash": "d8d1883d00f049801436c2e75a9cc379"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/run_test.go": {
+    "mtime": 1773882087.9704885,
+    "hash": "f92e3d7efcb7873da0e532b15e64aa1e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/hook_test.go": {
+    "mtime": 1773382192.9437947,
+    "hash": "eaee718f4a5d9d0a9373a90f5cd59391"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/testmain_test.go": {
+    "mtime": 1773382192.9485595,
+    "hash": "f41107e0e0a51a1104bb593596d9fbdc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/repo.go": {
+    "mtime": 1777612532.4944155,
+    "hash": "f51bf30669af54b2a327a80f1560d1c1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/fix_integration_test.go": {
+    "mtime": 1777994025.4237857,
+    "hash": "5a9f3f3c1fdf044c2e3a15b5423dedb7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/analyze_integration_test.go": {
+    "mtime": 1773882087.9667048,
+    "hash": "4d46ca01f965d04101bec3c502041b46"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/fix.go": {
+    "mtime": 1778028819.724353,
+    "hash": "b4e9c148156bd2a9df55360f61002768"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/repo_test.go": {
+    "mtime": 1773382192.9473193,
+    "hash": "6f7611844f2187b9fbca55c870f1c2c9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/backfill.go": {
+    "mtime": 1773747592.1257036,
+    "hash": "e5b2b7828e2491fe4555210e9035c7f0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/refine_test.go": {
+    "mtime": 1777924697.81566,
+    "hash": "8831b1a517dcefe89294a6d4c261daa6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/summary.go": {
+    "mtime": 1773882087.9713323,
+    "hash": "987d0473c83cdb32e46cac762de7eb34"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/daemon_integration_test.go": {
+    "mtime": 1773882087.9677725,
+    "hash": "70d470bd2afddab35802a0028f1ac794"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/completions.go": {
+    "mtime": 1777296955.2783816,
+    "hash": "9a63b75a545a2e5bf1568ca7420da661"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/backfill_tokens_test.go": {
+    "mtime": 1773882087.9669662,
+    "hash": "a02ce830efa785994b87922965ee0d41"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/helpers_test.go": {
+    "mtime": 1776877538.2877269,
+    "hash": "7aa06e318f556e057ba96cd813745234"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/mock_daemon_test.go": {
+    "mtime": 1773382192.945684,
+    "hash": "5f42697532a76f0c4bd515ca79e9634f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/ghaction.go": {
+    "mtime": 1774500555.8979416,
+    "hash": "0bc92a9e8d83d31abf7a7ec74cae3f6f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/postcommit_test.go": {
+    "mtime": 1773882087.9697402,
+    "hash": "ba711f9c4aff927cee1c5ce01133bb27"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/analyze.go": {
+    "mtime": 1777924697.814699,
+    "hash": "c71090d25e796a5d3ebf4bf55c7dcb5e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/show_test.go": {
+    "mtime": 1773382192.948184,
+    "hash": "fdb3742ab74a993937e266c2eae7fb37"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/daemon_api.go": {
+    "mtime": 1774570557.8570127,
+    "hash": "bff0084b11f949c0658ec3e10b81f793"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/main_integration_test.go": {
+    "mtime": 1774312933.4094574,
+    "hash": "8302da63f27a828f268ba335b2995d85"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/status.go": {
+    "mtime": 1778690533.5491834,
+    "hash": "23b93c6370576266d8cf3a3e1ef6619d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/fix_repo_roots.go": {
+    "mtime": 1774500555.8973958,
+    "hash": "4cab3ce7ff1463ec4651694a822c2642"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/log_cmd.go": {
+    "mtime": 1773382192.9445884,
+    "hash": "af508653e7b0b35a1d6ca4e7639e7a0d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/processcheck_common.go": {
+    "mtime": 1773382192.9461217,
+    "hash": "77c1c2c418743e61355a8f7b82da2c86"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/client_test.go": {
+    "mtime": 1773382192.9404435,
+    "hash": "57f9be7adf22050f3534cb095aa6fa46"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/helpers.go": {
+    "mtime": 1773382192.94334,
+    "hash": "0ae0f45030aa3e0764d6f1cdfae685dc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/local_review_test.go": {
+    "mtime": 1773382192.944525,
+    "hash": "b03b25f087228ec06bc41f4cda09f858"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/review_test.go": {
+    "mtime": 1778178935.0162644,
+    "hash": "e10770211aeb55fe2655e8840d0b337a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/processcheck_windows.go": {
+    "mtime": 1773382192.94629,
+    "hash": "02289fa05c82083f031dfa5d33edf6c2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/wait_test.go": {
+    "mtime": 1773382192.9552631,
+    "hash": "a8522920b8149cee4986db5beae4e2ba"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/insights.go": {
+    "mtime": 1774365086.8865051,
+    "hash": "aab38600385325998af035453d0380a9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/mock_server_test.go": {
+    "mtime": 1773382192.9457495,
+    "hash": "aa110f6f5ecfffeab21bedd7ac7f1fc4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/main.go": {
+    "mtime": 1774365086.886715,
+    "hash": "589113bfee38eda7bfedc5f24788f3f4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/fix_mock_test.go": {
+    "mtime": 1773382192.9425204,
+    "hash": "d5837100dbe213f0911066a8d12316f4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/summary_test.go": {
+    "mtime": 1773747592.1284344,
+    "hash": "677804bcacb07167dbcf9287518411cc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/completions_test.go": {
+    "mtime": 1777296955.2785046,
+    "hash": "c8341da422e8cc1599ff263f543bc8f9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/list_test.go": {
+    "mtime": 1773382192.9443653,
+    "hash": "09c02c63486d9df135ab32802f6c17ea"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/main_test.go": {
+    "mtime": 1775235870.0897646,
+    "hash": "f3d7d797407d5cf647d376f03ebf6d4e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_addressed_test.go": {
+    "mtime": 1773882087.9756274,
+    "hash": "db400c2be16b0c5b3e2f755dac5aee0e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_navigation_test.go": {
+    "mtime": 1773882087.9764304,
+    "hash": "71f37da7dc484581050dfd2272b2b886"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_branch_test.go": {
+    "mtime": 1773882087.975903,
+    "hash": "0a4cf4d6d64b1993bd771967cbdadf55"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/handlers_modal.go": {
+    "mtime": 1778690533.5503714,
+    "hash": "fc9911521a1cea9990a20b093c249046"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/render_queue.go": {
+    "mtime": 1778690533.5520842,
+    "hash": "add89c4b9eece0ff84c726995c73a34e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/filter_test.go": {
+    "mtime": 1773882087.973702,
+    "hash": "a87abbf9782c9a7c1bbaab30eb21f33e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_clipboard_test.go": {
+    "mtime": 1778313554.8216279,
+    "hash": "3e07ba489e90d25344673dfbd6717300"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/render_tasks.go": {
+    "mtime": 1773882087.975439,
+    "hash": "fe19009c6ffb61da5061347ff6332a4c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/fetch.go": {
+    "mtime": 1778690533.5497193,
+    "hash": "547c6c52763a5cfcb54d104003495d0a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/tui_test.go": {
+    "mtime": 1775072431.207986,
+    "hash": "715a1683b0c1046ce25947092802e0e8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/render_log_classify_test.go": {
+    "mtime": 1778690533.55191,
+    "hash": "1d2663a1ae72ca1a1cf67bce967c2a0d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/filter_queue_test.go": {
+    "mtime": 1777612532.4954257,
+    "hash": "e3a29d1fd0ab07ed8fbeab82bab7bc8f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/control_test.go": {
+    "mtime": 1773882087.9724472,
+    "hash": "17e45956f9c4c96a4ed2d0e174af8662"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/sse.go": {
+    "mtime": 1774896047.644777,
+    "hash": "5d2f5ad0ef49564bcd358f1e9a172edb"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/render_log.go": {
+    "mtime": 1778690533.5517154,
+    "hash": "da52b092d741c09bca0a73762d5637be"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/types.go": {
+    "mtime": 1777612532.4973774,
+    "hash": "1e5b8f45dfc9591e38d171cf29605c26"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/actions.go": {
+    "mtime": 1777547494.9521544,
+    "hash": "28611cf472162ea33a631d6a5fb9454b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/handlers.go": {
+    "mtime": 1778690533.5502336,
+    "hash": "410f9d545ea4d557a43a3c6662585943"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/queue_test.go": {
+    "mtime": 1777138883.746775,
+    "hash": "99912f3e591e598cae3d28f8b31e5e2a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/action_test.go": {
+    "mtime": 1774952889.738404,
+    "hash": "36bc1d695ee9aa156cc8f4daf29ed334"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/render_review.go": {
+    "mtime": 1773882087.975318,
+    "hash": "e617fab9cac20993a69d4b0a610a2297"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_views_test.go": {
+    "mtime": 1773882087.976618,
+    "hash": "4b2144abebd553e3e2a4127220ef09f7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/control.go": {
+    "mtime": 1773882087.972211,
+    "hash": "c48936275ebee8b7bb7cd2ea63dfd993"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/control_runtime.go": {
+    "mtime": 1773882087.972352,
+    "hash": "7760c02c06cec4ca045b02036a65b6d4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/util.go": {
+    "mtime": 1773382192.9546995,
+    "hash": "2148abe8ac107efc4329bef82820b08d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/control_handlers.go": {
+    "mtime": 1778690533.5495532,
+    "hash": "7baaaffbe8ebbb6c2310c8aabe1e49c9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/filter.go": {
+    "mtime": 1778690533.550007,
+    "hash": "966074a7b0d1e41db2dddaef41169fe0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/filter_test_helpers.go": {
+    "mtime": 1773882087.9738004,
+    "hash": "aa0c0ca9e78735288a1554f638c72a59"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/processcheck_unix.go": {
+    "mtime": 1773882087.9746501,
+    "hash": "af4c4ea7fe32088c29ba994b602e7d2b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/filter_tree_test.go": {
+    "mtime": 1773882087.9739015,
+    "hash": "1a5a0b4bc2d1a7ece38f1f97e208bc22"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/nav.go": {
+    "mtime": 1778690533.5514376,
+    "hash": "b4f04265640ebc22878565ee4e3fb214"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_fetch_test.go": {
+    "mtime": 1773382192.9531715,
+    "hash": "bd838c09375f60c525e17fba520c0e24"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/tui.go": {
+    "mtime": 1778690533.5523164,
+    "hash": "9ba9f8ebe08cd9f34ed085707a54892b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/filter_stack_test.go": {
+    "mtime": 1777612532.495773,
+    "hash": "ee4302917e1ecab2cbc6f830856e9cd7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/render_filter.go": {
+    "mtime": 1773382192.952146,
+    "hash": "1a67a90517ee60f385b9f9dfb86dc78a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/filter_search_test.go": {
+    "mtime": 1776627938.2231116,
+    "hash": "9e0020b20d9b78a20c0348071c05d9db"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/handlers_queue.go": {
+    "mtime": 1778690533.5508854,
+    "hash": "35b63f53cefc9527690c9ee9ea239272"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/api.go": {
+    "mtime": 1777547494.9523354,
+    "hash": "b578362f7e2a0678eebdff84e87853df"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/helpers_test.go": {
+    "mtime": 1778690533.5510688,
+    "hash": "1ac76df87bbfae9f17e940584e63784c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/control_types.go": {
+    "mtime": 1773882087.9727142,
+    "hash": "b9b5cb613982d535ab42a8a8b7d18a12"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/handlers_review.go": {
+    "mtime": 1775503974.3200874,
+    "hash": "a69350773dab877731d9e9c71b27f254"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_render_test.go": {
+    "mtime": 1773382192.9536345,
+    "hash": "cf02a27c053f46def6beb1083d3e7a48"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/control_unix_test.go": {
+    "mtime": 1773882087.9727862,
+    "hash": "d62c3797aebd387796f775697ebeae14"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_log_test.go": {
+    "mtime": 1773882087.976217,
+    "hash": "d1f53e5c933c294fa67ad6f29eac1d42"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/helpers.go": {
+    "mtime": 1774365086.887197,
+    "hash": "b0f2633c2974dd8931681b32cf0e0cfd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/handlers_msg.go": {
+    "mtime": 1778690533.5506566,
+    "hash": "d6deb3a6b6f92b42efc9b5ac13c3723d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_fix_panel_test.go": {
+    "mtime": 1773382192.953259,
+    "hash": "77425942a716387494b295661098370c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/processcheck_windows.go": {
+    "mtime": 1773882087.9747093,
+    "hash": "a3bbcc1d7806c787a198abf435eb1129"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/sse_test.go": {
+    "mtime": 1774896047.6448638,
+    "hash": "586acaabf4f4cc67a70ad3f2bc051a44"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/cmd/roborev/tui/review_test_helpers_test.go": {
+    "mtime": 1773382192.9537008,
+    "hash": "78d949399eefe82df93e3af505089a7f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/ghaction/ghaction_test.go": {
+    "mtime": 1775182585.772851,
+    "hash": "02efe9b5eb1681f9256ce93c772f5514"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/ghaction/ghaction.go": {
+    "mtime": 1775182585.7725818,
+    "hash": "1045b7c31e17a360e84a7b606e7d2c98"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/update/update.go": {
+    "mtime": 1774112574.1333737,
+    "hash": "93decce576116e7dc4da911956267e8d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/update/update_test.go": {
+    "mtime": 1774112574.1335607,
+    "hash": "0283af087424d897551adbe775b2fa9a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/config/config.go": {
+    "mtime": 1778690533.5527074,
+    "hash": "12e11d84dbaed5f4d1b2c4c25d096efc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/config/config_error_test.go": {
+    "mtime": 1777924697.820934,
+    "hash": "6f3708ba563c210915a7413744d44abf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/config/keyval.go": {
+    "mtime": 1775615372.7617676,
+    "hash": "a607eaa4308c0551c9ae4e33d5cc1a64"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/config/keyval_test.go": {
+    "mtime": 1773382192.962277,
+    "hash": "0df045835808b311a6ee7e2b116b020f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/config/config_classify_test.go": {
+    "mtime": 1777924697.820856,
+    "hash": "9f24e05bfc57b44bf5adc10819c7a762"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/config/config_test.go": {
+    "mtime": 1778690533.553004,
+    "hash": "3181d66f009ef036c91c24dd75fb1171"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/config/config_test_helpers_test.go": {
+    "mtime": 1773382192.9619346,
+    "hash": "3364cb7391c0fffe64afbc99e73e8d6b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/streamfmt/render.go": {
+    "mtime": 1774365086.89612,
+    "hash": "2900aa9533601fa45fd7c7cd41606767"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/streamfmt/codex_tracker_test.go": {
+    "mtime": 1774112574.1313725,
+    "hash": "2b934a207049994f850ec5fff7f60ca2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/streamfmt/codex_tracker.go": {
+    "mtime": 1774112574.1311624,
+    "hash": "bd1dfa50f48c3da6133cbf43be8918d7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/streamfmt/streamfmt.go": {
+    "mtime": 1776436708.4229453,
+    "hash": "5b697fa7b858d3d9c5a0defd44752a67"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/streamfmt/streamfmt_test.go": {
+    "mtime": 1776436708.423284,
+    "hash": "c95b1eb146cb2425a6cdbf3f24077c69"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/streamfmt/render_test.go": {
+    "mtime": 1774365086.8962274,
+    "hash": "11caf81b4edfa803bf3b76c5a2c97048"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/worktree/worktree_integration_test.go": {
+    "mtime": 1773882087.986274,
+    "hash": "8dd169271c3f59e914cad88b8c18be0a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/worktree/worktree.go": {
+    "mtime": 1773882087.9860754,
+    "hash": "f26950c110c7422cc044c96d08bb607b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/worktree/worktree_test.go": {
+    "mtime": 1773882087.986474,
+    "hash": "fcdcb4d46549744612b6eec9636e9a33"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/worktree/uid_windows_test.go": {
+    "mtime": 1773882087.9858692,
+    "hash": "4f252961eb900a3a5d25afb2078945bc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/worktree/uid_unix_test.go": {
+    "mtime": 1773882087.985803,
+    "hash": "b312d0d1daf85b84605535b0b33c7e57"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/process_test.go": {
+    "mtime": 1774365086.893545,
+    "hash": "2b77550067f555c03841298a4cceec48"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/codex.go": {
+    "mtime": 1778178935.016741,
+    "hash": "f1e44fbfaa5f4cd7d5694095fc27a612"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/kiro_test.go": {
+    "mtime": 1773532226.0370877,
+    "hash": "0bf89e737b8d8fbc3159dfb8f531e8e6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/session_id_test.go": {
+    "mtime": 1773382192.9605563,
+    "hash": "0bc0e74eab4135231cd3934950bceab4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/test_agent.go": {
+    "mtime": 1777994025.4258275,
+    "hash": "910ed4e6e75a0a65ef4328eb4ab09e3d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/test_agent_session_test.go": {
+    "mtime": 1777994025.4259508,
+    "hash": "84c6808f68a05964013600a1d9165f22"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/clone_config.go": {
+    "mtime": 1774500555.8999848,
+    "hash": "e27f7d8c0736bf98ec9d7abfd3228741"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/pi_test.go": {
+    "mtime": 1774500555.9085135,
+    "hash": "e74360ed08cbaaace45b55e8584cded7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/session_capture.go": {
+    "mtime": 1777994025.4250884,
+    "hash": "8bc8aeaf8382c89e5e5cc8b62e592793"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/stream_json.go": {
+    "mtime": 1774365086.8937464,
+    "hash": "695d058e67821bf097f187c39032e356"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/agent_test_cli_helpers_test.go": {
+    "mtime": 1776489304.5120912,
+    "hash": "72d1eb5ed3816ce62cdedceacc9b0ec5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/schema_agent.go": {
+    "mtime": 1777138883.7485332,
+    "hash": "1b75b81f03c417eb09b11eeac705235e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/agent_test_assert_helpers_test.go": {
+    "mtime": 1775615372.76073,
+    "hash": "335353812052a3524d8c497f0b70e0ae"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/cli_runner.go": {
+    "mtime": 1774365086.8921766,
+    "hash": "d0e37d3d777f346b4847b730b0034872"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/kilo_test.go": {
+    "mtime": 1775503974.3215835,
+    "hash": "94add22245d5990d35adb38c6e80dc22"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/integration_helpers_test.go": {
+    "mtime": 1775615372.7611976,
+    "hash": "efc9d376ff492e88c6da7553a5e0b7a7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_validation_test.go": {
+    "mtime": 1777924697.8197553,
+    "hash": "ed2cfe90afc9b849a65b89d63eb722a6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_integration_test.go": {
+    "mtime": 1773382192.957065,
+    "hash": "c9777df3bd489b63a3a374fadc960d50"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/session_capture_test.go": {
+    "mtime": 1773382192.9604483,
+    "hash": "3f376334b741b0c013c07e96bfd278d4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/session_id.go": {
+    "mtime": 1773382192.960501,
+    "hash": "85c6d23373dd7fd807411ffb3d62e191"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_test.go": {
+    "mtime": 1777924697.8195693,
+    "hash": "65df3d54fc6d0a56eb4d387120ff3379"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/opencode.go": {
+    "mtime": 1776034747.0554779,
+    "hash": "01d9db1aa2c92616ed97789e751ab8c9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/kilo.go": {
+    "mtime": 1774500555.9071577,
+    "hash": "26074faaaf3c56638b0a71e4d0a79dd9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/limit.go": {
+    "mtime": 1778028819.7248945,
+    "hash": "5ebba455d48a4d40122e3b724f349e4f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/pi.go": {
+    "mtime": 1774500555.9083617,
+    "hash": "334d1caba6ccd1b9a8de97c602503c3a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/session_writer_test.go": {
+    "mtime": 1777994025.4253747,
+    "hash": "66470db9882e9134d991c486ca8298b2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_test_helpers_test.go": {
+    "mtime": 1773382192.9574716,
+    "hash": "b17ff517a86f2e377050b6f86a7ba721"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_client_files.go": {
+    "mtime": 1775615372.7605598,
+    "hash": "c2d588a1dfac23abb0000f37d4755369"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/gemini.go": {
+    "mtime": 1774500555.9069479,
+    "hash": "58b6c40bb762ee3e77e257fa64e924c8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/spec.go": {
+    "mtime": 1774365086.893622,
+    "hash": "8bd43adde0f072b8a8b432696ada62e1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/limit_test.go": {
+    "mtime": 1778028819.725281,
+    "hash": "bf7fb924b61423da63c01e7b49aaf5b8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_client_terminal.go": {
+    "mtime": 1776877538.289416,
+    "hash": "a9b28d7c4541859e3d05200e7b04320a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/cli_runner_test.go": {
+    "mtime": 1774365086.8922575,
+    "hash": "bc12e28ceb468d0fbbc32af9ad681bc5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/copilot.go": {
+    "mtime": 1774500555.9055495,
+    "hash": "170d789fd3ccf7b17fd9982e5a12746f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/droid.go": {
+    "mtime": 1774500555.9063518,
+    "hash": "cab2a696f749c123b8ef6ce95c49f366"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/claude.go": {
+    "mtime": 1777138883.7478275,
+    "hash": "6c782f3e962efe8567d65d61b7439921"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/cli_wait_error.go": {
+    "mtime": 1775615372.7610545,
+    "hash": "766501b664685fc9e6561c75738e8f5a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/review_output.go": {
+    "mtime": 1773382192.9603355,
+    "hash": "04e5f6186b8891e767f39e270f8be570"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/kiro.go": {
+    "mtime": 1774500555.907402,
+    "hash": "14f7e13ae9d0a9589083603fac27dbc0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/process.go": {
+    "mtime": 1773882087.9790196,
+    "hash": "6e91a133c5ddac6d10d42a6ab6e22850"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/limit_parse.go": {
+    "mtime": 1778028819.7250063,
+    "hash": "1d7ffa65de186509fbfb5b6bcff1bbc8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_agent.go": {
+    "mtime": 1777924697.8184237,
+    "hash": "8198f5b08de7428cc653e54aefa46de0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/agent.go": {
+    "mtime": 1775571515.4906085,
+    "hash": "d898cb022073a7aca18a74890ab5b0b5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/model_resolution.go": {
+    "mtime": 1777924697.8201354,
+    "hash": "57bca6df0c47023ea3156f3a774e77df"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/agent_test.go": {
+    "mtime": 1777994025.424845,
+    "hash": "b9ea06a678bf1878f9b768a08fce9ab9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/schema_agent_test.go": {
+    "mtime": 1777138883.7486398,
+    "hash": "9bc82a687a7952874a7963ef8331172a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/kilo_unit_test.go": {
+    "mtime": 1775503974.3216648,
+    "hash": "c2473d6fac736d2df3ea86a3298ff1b7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/cli_wait_error_test.go": {
+    "mtime": 1774365086.892395,
+    "hash": "a1b96c9be5d57ab8ed61dcfe17b87a50"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_resolution_test.go": {
+    "mtime": 1777924697.8194208,
+    "hash": "def77964fb267cb5aa2dbbac5045a323"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/session_writer.go": {
+    "mtime": 1777994025.4252548,
+    "hash": "51c7e6bb8d759c170f9ce45a9276557c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/droid_test.go": {
+    "mtime": 1774500555.906612,
+    "hash": "fd7fae908ed05d1ab9be713b74a84639"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/opencode_unit_test.go": {
+    "mtime": 1775503974.321907,
+    "hash": "0bd89eb5ff65fc56dccf760d279c84fa"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/claude_test.go": {
+    "mtime": 1777138883.7479978,
+    "hash": "1c1489ff8384f42079dceea4abdb7fbc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/cursor_test.go": {
+    "mtime": 1774500555.9061623,
+    "hash": "040acc6b9694bf3d89de7b24314e4191"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/opencode_test.go": {
+    "mtime": 1776034747.0557222,
+    "hash": "7d3b897f87f1bbf860ec9e06d67830bf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/cursor.go": {
+    "mtime": 1774500555.9059172,
+    "hash": "79a38449dd6482a7bf102061b2d0b5c6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/model_resolution_test.go": {
+    "mtime": 1775235870.0904512,
+    "hash": "f5479aa713fbf55aa444648a682f254c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/limit_parse_test.go": {
+    "mtime": 1778028819.7251692,
+    "hash": "0bc2216d2ca599e056a966c605b7caa2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_script_test.go": {
+    "mtime": 1773382192.9571517,
+    "hash": "afec2a0707e01327e0f3c6961a0e900f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_resolution.go": {
+    "mtime": 1777924697.8193395,
+    "hash": "40ab4d586e0b65c2f7b4c8000badcf82"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/gemini_test.go": {
+    "mtime": 1774365086.8931866,
+    "hash": "861bd37043498d6cf7d30c42cc36fe1b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_client_permissions.go": {
+    "mtime": 1777924697.8189697,
+    "hash": "987fe606532ed7db1d6938387a96d419"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/acp_auth_test.go": {
+    "mtime": 1776877538.2892606,
+    "hash": "8aae63cdaa59da4cfcc1fbb9ce71f959"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/spec_test.go": {
+    "mtime": 1774365086.893683,
+    "hash": "802ad8d34d7ecf1c7a94a4826592007f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/codex_test.go": {
+    "mtime": 1778178935.0169096,
+    "hash": "c3675255f68195c24fc3541b1534e1c2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/agent/copilot_test.go": {
+    "mtime": 1774500555.9057727,
+    "hash": "3aa0deca5c61609a66b1e09b7172ef07"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/commits.go": {
+    "mtime": 1774312933.414417,
+    "hash": "8e27458c6c5d927ee405fdcb19894c9e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/syncworker.go": {
+    "mtime": 1773382192.9807134,
+    "hash": "e675fa677a0ef7cb4e67adcaa1468cc6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/models.go": {
+    "mtime": 1778690533.555167,
+    "hash": "4c68d26427ba311ffd49fe914c416687"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/db_migration_test.go": {
+    "mtime": 1777612532.499456,
+    "hash": "926d9ef15ed5d11bda0525a5985cb5f0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/uuid_test.go": {
+    "mtime": 1773382192.9809427,
+    "hash": "6da7429bdf44be840f377c94b2d02f31"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/models_test.go": {
+    "mtime": 1777138883.7638524,
+    "hash": "5c4df8a19d2aa7e2e6f762b785cfed08"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync_ordering_test.go": {
+    "mtime": 1773382192.9801526,
+    "hash": "7852737ba2af1f69833fac60dfcf7e54"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/reviews.go": {
+    "mtime": 1775615381.8594952,
+    "hash": "9929ad7155836bb5ef3d7bd9453e2a0e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/db.go": {
+    "mtime": 1777612532.498873,
+    "hash": "c99b3f52a7024531b95f5d614fdca392"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync.go": {
+    "mtime": 1777138883.764387,
+    "hash": "8bdbdcec14c1a7c1d7069753758cee77"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/db_test.go": {
+    "mtime": 1777138883.763059,
+    "hash": "3705f660eca184fb90ddb9212b5a841d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync_remap_test.go": {
+    "mtime": 1773382192.980342,
+    "hash": "fc46e5fc3b010537915b20a7a1ec0f3a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/ci_test.go": {
+    "mtime": 1777138883.7586498,
+    "hash": "4c7fd3b4a999fc5893e27482b4906c9c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/repos_test.go": {
+    "mtime": 1777612532.50031,
+    "hash": "a97834d99dc2baf6c29f8696028c5786"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync_queries_test.go": {
+    "mtime": 1777138883.7646453,
+    "hash": "031b16d3f814cb18aca3145231a26850"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/postgres_integration_test.go": {
+    "mtime": 1773382192.9783967,
+    "hash": "7aa120c2de4e52502dba971a3cf84006"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/test_helpers_test.go": {
+    "mtime": 1773382192.9808156,
+    "hash": "587d399e92437fad1e861e3f5537a6f6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/ci.go": {
+    "mtime": 1777138883.7584362,
+    "hash": "5f6ea2e5cc21ec3182bd1d83201ee1be"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/db_repo_test.go": {
+    "mtime": 1773532226.0396895,
+    "hash": "5318e5a4e076e52649edb754eea97faa"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/postgres.go": {
+    "mtime": 1777138883.7640345,
+    "hash": "269f6f6f7719f2a93eeb9ac44624b4f5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/min_severity.go": {
+    "mtime": 1775615381.8577018,
+    "hash": "221fbc3550a1d918bdf732cba782571e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/hydration.go": {
+    "mtime": 1777138883.7632236,
+    "hash": "839c9c2559a8265fbc6e965fb3631675"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/db_job_test.go": {
+    "mtime": 1777138883.762858,
+    "hash": "c62948a7a40e7cf5799955e9e986ee96"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync_identity_test.go": {
+    "mtime": 1773382192.9800498,
+    "hash": "36a95e3eae433be8fbbd8856fb96f9ce"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/summary.go": {
+    "mtime": 1773747592.1336389,
+    "hash": "7997b349d74421dcc7a9fc8a10c20782"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/reviews_test.go": {
+    "mtime": 1775615381.859807,
+    "hash": "f084e5e7427fee417e01a1e690883697"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/jobs.go": {
+    "mtime": 1778690533.554938,
+    "hash": "b2f1a725b7d9bf07bfe199edbbe3a7ce"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/repos.go": {
+    "mtime": 1777612532.49995,
+    "hash": "0d9eab10dfdd445986679d8433cc28d3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/postgres_test.go": {
+    "mtime": 1774896047.656651,
+    "hash": "ff9ab59fdd8bd8b1f64eb002d0087f68"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/verdict.go": {
+    "mtime": 1775615381.8603508,
+    "hash": "ee1e8d7c55791dd4cc4afd3c8283139c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync_backfill_test.go": {
+    "mtime": 1774896047.6575408,
+    "hash": "fb12777b5f0c6159a9404070aba77b75"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/uuid.go": {
+    "mtime": 1773382192.9808805,
+    "hash": "d28483e80b99170fd670ebac853e924e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync_test_helpers_test.go": {
+    "mtime": 1773382192.980534,
+    "hash": "1434b0ec5200ff01c8126a96ac2800c4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/db_helper_test.go": {
+    "mtime": 1773747592.133513,
+    "hash": "267b072c97cebfd01d4d9d4951fa74c8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/verdict_test.go": {
+    "mtime": 1775615381.8604805,
+    "hash": "adfa4bdc4fb191f72a3c12939454d8db"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/sync_state_test.go": {
+    "mtime": 1773382192.9804342,
+    "hash": "61429c3266aad8c8063935ee2c6fac62"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/db_filter_test.go": {
+    "mtime": 1778690533.554757,
+    "hash": "c0cc6eaeb54757e35e34ec2d6456e1b6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/summary_test.go": {
+    "mtime": 1773747592.1337533,
+    "hash": "e9605cb9d2161e360e9eff3ddeffba0d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/postgres_migration_test.go": {
+    "mtime": 1777138883.764144,
+    "hash": "81db8177f949a3d129acbb8b29326a04"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v7.sql": {
+    "mtime": 1773382192.9796112,
+    "hash": "d1ceb31d47d5be88f99a8eb86e135671"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v10.sql": {
+    "mtime": 1774896047.656986,
+    "hash": "effd074d243d3331d46627b19fcc4b6b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v11.sql": {
+    "mtime": 1775615381.8599155,
+    "hash": "95a5ebc426cc364f9a6a390e92a739df"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v6.sql": {
+    "mtime": 1773382192.9795518,
+    "hash": "e58f58b63a517c1b27b4df0518232ec3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v4.sql": {
+    "mtime": 1773382192.9794254,
+    "hash": "d16e835fa98e29a131cd7b27453ed2f1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v12.sql": {
+    "mtime": 1777138883.7642474,
+    "hash": "aeba73cd84ee4f11600da4154958e4c5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v5.sql": {
+    "mtime": 1773382192.9794831,
+    "hash": "d6fc118045f877a5ba60168bd4234667"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v1.sql": {
+    "mtime": 1773382192.979309,
+    "hash": "165669e17912029b80e4dfc4780eb489"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v3.sql": {
+    "mtime": 1773382192.979362,
+    "hash": "f39d5f44c125aaca92f032a67b5c745f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v8.sql": {
+    "mtime": 1773882087.984779,
+    "hash": "2db54f4b650bc0aa183e2e606d793300"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/storage/schemas/postgres_v9.sql": {
+    "mtime": 1774324034.949982,
+    "hash": "dc60e1abdaab25580706e7f287c86d0a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon_client/generate.go": {
+    "mtime": 1777547494.9579766,
+    "hash": "04cddfe73cc30cb6461e9809cf35a7cb"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon_client/client.gen.go": {
+    "mtime": 1778690533.5543768,
+    "hash": "8fadf8539cfee896b963ea7ffa2f58dc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon_client/openapi_generate/main.go": {
+    "mtime": 1777547494.9583657,
+    "hash": "6338d3685392a361c94d74ff4ce37031"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/githook/githook.go": {
+    "mtime": 1773382192.9712844,
+    "hash": "a417e54d191cc1e1162f85714553d8ac"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/githook/githook_test.go": {
+    "mtime": 1775615372.7636395,
+    "hash": "c31dbc1369120b8b139df95bad17da10"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/github/comment_test.go": {
+    "mtime": 1775072431.2102299,
+    "hash": "5bf9df1927c4fe9ae8e39fa02ae9b5e3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/github/comment.go": {
+    "mtime": 1775072431.2101014,
+    "hash": "c753b1a7e2d40523705b491ec22d70a6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/github/repo_ops.go": {
+    "mtime": 1775072431.2104847,
+    "hash": "b9abc617b2e922d7af39dbf1a23fcd5d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/github/client.go": {
+    "mtime": 1775072431.2099757,
+    "hash": "a3a493aba8d0565080fececc930b81db"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/github/repo_ops_test.go": {
+    "mtime": 1775072431.2106524,
+    "hash": "b190fc7a341fc87ccf597a947aa65f4f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/github/pr_discussion.go": {
+    "mtime": 1775072431.2103872,
+    "hash": "d68820e04905e80fe3d74493796d482f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/testenv/barrier_test.go": {
+    "mtime": 1774312933.4183118,
+    "hash": "43178725e1f2029f167aab2ab253cdb3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/testenv/testenv.go": {
+    "mtime": 1774312933.4184923,
+    "hash": "5d275ba9548511e38243754c85ec2415"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/testenv/barrier.go": {
+    "mtime": 1774312933.4181435,
+    "hash": "ea555b3c79c80d34c914ebc2d05d2071"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_auto_design_test.go": {
+    "mtime": 1777138883.7550344,
+    "hash": "50dda2d2d1b87cfab03adda5b135670b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/githubapp_test.go": {
+    "mtime": 1773882087.9812021,
+    "hash": "6d5ed638350a6634b4a35c2d6586b77c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/classifier_test.go": {
+    "mtime": 1777138883.7537692,
+    "hash": "5e36bb451f8b5f946473da71b5077a74"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/classifier.go": {
+    "mtime": 1777138883.7536693,
+    "hash": "93ae0c62aa87300ba408a1b080f0b2ba"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/worker_integration_test.go": {
+    "mtime": 1773382192.9698906,
+    "hash": "96bc1fac3ed012afc2dfdd5d31c873a4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/hooks.go": {
+    "mtime": 1774324034.9422553,
+    "hash": "a37ea434fea9339b8d94937ba297f46a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/compact_test.go": {
+    "mtime": 1773382192.9648569,
+    "hash": "0b5c683f7c4ca31321d9400192078479"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/worker_classify_testhook_test.go": {
+    "mtime": 1777138883.7560134,
+    "hash": "2e3edda492b40916a967f7f7bb839d7b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server.go": {
+    "mtime": 1778690533.553467,
+    "hash": "c1ecdb5b5897220c3903ff8331a3e73d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/outputbuffer_test.go": {
+    "mtime": 1773382192.9671478,
+    "hash": "12fdc873cda7317ec2af4ab3df88b8e2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/outputbuffer.go": {
+    "mtime": 1773382192.9670124,
+    "hash": "7d7a583203fb3860955edce65378d6a3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/worker.go": {
+    "mtime": 1778028819.725528,
+    "hash": "ee6dd46cd214ee6214999a9761524bd9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/kill_windows.go": {
+    "mtime": 1773882087.9818807,
+    "hash": "464d0fc6e10354cd3025ed59364a5384"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/kill_unix.go": {
+    "mtime": 1773882087.981604,
+    "hash": "79dd46b18e1afabedd9e7de9003ec311"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/kill_windows_test.go": {
+    "mtime": 1773382192.966683,
+    "hash": "8f8cc8cb9e76da011fd0f4e4ff4d2335"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_auto_design.go": {
+    "mtime": 1777924697.8216538,
+    "hash": "8e9ad3baceff062407bad708bfca3823"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/config_watcher.go": {
+    "mtime": 1775571515.4913895,
+    "hash": "07661ab6279fdc62fe99cb9d9f574ec6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_actions_test.go": {
+    "mtime": 1777547494.956015,
+    "hash": "cd2f85ac8e5231c4eedf05815870c7b9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/broadcaster.go": {
+    "mtime": 1774324034.9419334,
+    "hash": "c2392f80c46992cdfb0e55a6791fecdc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/runtime.go": {
+    "mtime": 1774896047.6516495,
+    "hash": "23e163c899ea2ad408a61b65b21e4413"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/types.go": {
+    "mtime": 1778690533.5541303,
+    "hash": "0e2d7d58927d97df1cb8f7f1cab0c3e7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/e2e_ci_auto_design_test.go": {
+    "mtime": 1777138883.7540555,
+    "hash": "305ea54bc955ee4e377d607691805bcf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/errorlog.go": {
+    "mtime": 1773382192.9651625,
+    "hash": "50752d9363d16ff6449349c4591cedb0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_ops_test.go": {
+    "mtime": 1777547494.9568133,
+    "hash": "372aa85dc195dc2d3f945a302798e728"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/githubapp.go": {
+    "mtime": 1775072431.2094617,
+    "hash": "531fbe77344b941d91e0f9e3928c936f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/compact.go": {
+    "mtime": 1773382192.9647925,
+    "hash": "897299377704db2dde06573091c0d6a1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/insights_test.go": {
+    "mtime": 1777547494.9549959,
+    "hash": "308f5d87170e351093d265c21c5cebe1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/ci_poller_test.go": {
+    "mtime": 1775615381.8538008,
+    "hash": "c33ec27ed60a0dbc7755f26f4d5edad8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/client.go": {
+    "mtime": 1775433381.3093688,
+    "hash": "f883baf0ddaf89e6d2c15f9e510d0add"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/normalize.go": {
+    "mtime": 1773382192.9667904,
+    "hash": "aaf5df58dec0433e7eeb1ff8499bd59a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/routes_test.go": {
+    "mtime": 1778690533.553263,
+    "hash": "fad750caee32b48250a17364084d7aaa"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/event_test.go": {
+    "mtime": 1774324034.9420667,
+    "hash": "95c7846b415a923e00c794ae8bedb24d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/ci_poller.go": {
+    "mtime": 1777924697.8212492,
+    "hash": "0eb92e54e19c0925cd973960b69ccc2d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/normalize_test.go": {
+    "mtime": 1773382192.9669113,
+    "hash": "dbab9ca7c09d8415da901453817bd6bd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/testmain_test.go": {
+    "mtime": 1773382192.969633,
+    "hash": "c346bc215f03137b2d770334a45bf809"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/kill_unix_test.go": {
+    "mtime": 1773382192.9665034,
+    "hash": "c12092d2fa211b53d701ed2e4147ee87"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/worker_snapshot_test.go": {
+    "mtime": 1777994025.42659,
+    "hash": "a158d1cf19b70bf728e97d299cbe4cf9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/broadcaster_test.go": {
+    "mtime": 1773882087.9799645,
+    "hash": "2f420e44e54e0c42837c00381e801cea"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/joblog.go": {
+    "mtime": 1773382192.966148,
+    "hash": "024b309c1d29f4cd42434249f137e986"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/runtime_integration_test.go": {
+    "mtime": 1773382192.9675,
+    "hash": "28dc68714b4ea7d739e0a1bd31ff40ae"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/worker_classify_test.go": {
+    "mtime": 1777138883.7559037,
+    "hash": "55381c55926a2b6076dec0d51b214a47"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/activitylog.go": {
+    "mtime": 1773382192.9624844,
+    "hash": "f2ff5a54a341a8f9fe727bdb4773cff9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/hooks_test.go": {
+    "mtime": 1778178935.0171785,
+    "hash": "f9c3459f8532f97187a7ccb1bdc9e3df"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/remap_integration_test.go": {
+    "mtime": 1777547494.955227,
+    "hash": "26508bf832d147515e6def4a3b1e6432"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/activitylog_test.go": {
+    "mtime": 1773382192.9625826,
+    "hash": "d6648f424f60a03a13150550cb1a4177"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/worker_test.go": {
+    "mtime": 1778178935.0174627,
+    "hash": "346c07c7a50b14737c624aceb5527d6d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/endpoint.go": {
+    "mtime": 1774952889.7404003,
+    "hash": "fe50676998d5dd1461147965de34f703"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/ci_repo_resolver.go": {
+    "mtime": 1775072431.2090907,
+    "hash": "3842d7513bbce85f18e0a56eeb50923d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_output_test.go": {
+    "mtime": 1777547494.9569654,
+    "hash": "27761a8aa441f35ad4c5190201437145"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/errorlog_test.go": {
+    "mtime": 1773382192.9652562,
+    "hash": "3919ede5dde6a0c4edee39f03d930de8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/ci_repo_resolver_test.go": {
+    "mtime": 1775072431.2092154,
+    "hash": "879bdb156e81bda67678da5dfc10d3b7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/stream_integration_test.go": {
+    "mtime": 1777547494.9574218,
+    "hash": "37c1c95b0427a5e74932f0b35ae9cd22"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_integration_test.go": {
+    "mtime": 1777547494.956272,
+    "hash": "f4fe4480013d660ae7312e84190237e5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/config_watcher_test.go": {
+    "mtime": 1773882087.9807782,
+    "hash": "428748b43109a2e4092452e38ab5360b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/routes.go": {
+    "mtime": 1777547494.9553592,
+    "hash": "6905449feb16aad1259f0f4dff679737"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_stream_test.go": {
+    "mtime": 1777547494.957303,
+    "hash": "2696276d87c3735aad533411bd3843ff"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/joblog_test.go": {
+    "mtime": 1773382192.9663293,
+    "hash": "68555657d7493422e020646ee7b6b6f9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/e2e_auto_design_test.go": {
+    "mtime": 1777547494.9545364,
+    "hash": "7dccd1ac39ea7093c6baca09349be3ea"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/worker_classify.go": {
+    "mtime": 1777924697.8219583,
+    "hash": "7d2c423c050db5eb188947c8a6d1e346"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/runtime_test.go": {
+    "mtime": 1774896047.6518085,
+    "hash": "16dc45f65f7a0bc5cb6ee50e56549e42"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/client_test.go": {
+    "mtime": 1774365086.894141,
+    "hash": "ed1a06e12a255351e39f958137e589fb"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_repos_test.go": {
+    "mtime": 1777612532.49782,
+    "hash": "8419fedad4b9775b37c8e11c7f5b91ea"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/insights.go": {
+    "mtime": 1774365086.8942118,
+    "hash": "350f7dd5df3443b0bae07b9b02b9166b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/endpoint_test.go": {
+    "mtime": 1774952889.740699,
+    "hash": "e9f4fb6f8e13a39f4e9bf010924a5947"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_test.go": {
+    "mtime": 1778690533.553993,
+    "hash": "62aae28aca665e758336406a110d2bac"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/activity_handler_test.go": {
+    "mtime": 1777547494.9541075,
+    "hash": "2eff6ec21eea151261833b2dd6aeebb4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/server_jobs_test.go": {
+    "mtime": 1778690533.553693,
+    "hash": "b658a21a70c3b7c8becca394fc985aed"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon/health_test.go": {
+    "mtime": 1773382192.9656682,
+    "hash": "eda8eb85ee49a0239d72d6af2f20e76b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/prompt_body_templates.go": {
+    "mtime": 1776627938.2246785,
+    "hash": "40a2eb7b8e2ebd158b347e3e48933c56"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/prompt_test.go": {
+    "mtime": 1777994025.427425,
+    "hash": "7d9794e475e476db798f4748b25a3a78"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/template_context.go": {
+    "mtime": 1776627938.2251694,
+    "hash": "1327bf9ded23e8ec04e1cf70d56fe122"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/insights_test.go": {
+    "mtime": 1774365086.8948598,
+    "hash": "f792709bfcfa6c9ee8a9735769f0ecf1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/test_helpers_test.go": {
+    "mtime": 1776627938.230873,
+    "hash": "616652e9059e21e0c3d9f38a41f51b31"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/templates_test.go": {
+    "mtime": 1778178935.0195763,
+    "hash": "279a9284e2f5bd887a4084e30b8a5f30"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/classify.go": {
+    "mtime": 1777138883.7563682,
+    "hash": "31bb3b0fe505e8fd7c235707f0d93d83"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/prompt_body_templates_test.go": {
+    "mtime": 1776627938.2248123,
+    "hash": "6ac345a600fb013b93ccb6d55f06575a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/templates.go": {
+    "mtime": 1776489304.5147643,
+    "hash": "f1336dc389118bab0428e43acc5db531"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/classify_test.go": {
+    "mtime": 1777138883.7565207,
+    "hash": "f9f9d3983d1afd48193a78a7bd060cf7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/golden_test.go": {
+    "mtime": 1776627938.2239974,
+    "hash": "33b3f7f67985bff94b9487e69a83d61a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/insights.go": {
+    "mtime": 1776627938.2243114,
+    "hash": "4e01925aae45926ef8649130b3d837e9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/prompt.go": {
+    "mtime": 1778178935.018345,
+    "hash": "5d1e7a218989551d67b927967f071fe6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/analyze_test.go": {
+    "mtime": 1773382192.9720333,
+    "hash": "ca519d7fc8406771ab137258101bbcb0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/analyze.go": {
+    "mtime": 1773382192.9719398,
+    "hash": "d3bd01e420bd91d7f146cd527ea53d2d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/version/version.go": {
+    "mtime": 1774112574.1337125,
+    "hash": "0550b265e60772d7fbe65fc6f043fddf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/version/version_test.go": {
+    "mtime": 1774112574.1337984,
+    "hash": "6c0bf9d06ea0abb3b1e791671d246241"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/synthesis_test.go": {
+    "mtime": 1777138883.7582753,
+    "hash": "60f312544fcac11d4d1993d92d31bc02"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/synthesize_test.go": {
+    "mtime": 1777924697.8231642,
+    "hash": "a674f5a0b516bb9ae8400df0cf4c4c13"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/batch.go": {
+    "mtime": 1777924697.822721,
+    "hash": "250542bbf9350d84d79e9c6038b6d287"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/result_test.go": {
+    "mtime": 1773382192.9738042,
+    "hash": "a88186e898caf4f6d04aa941d6c614ce"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/result.go": {
+    "mtime": 1777138883.7578487,
+    "hash": "7a24480c2e258ed1450c323532f5db4b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/synthesize.go": {
+    "mtime": 1777924697.822958,
+    "hash": "b0aec0826c88f5bc21ed32c4a58f6bbc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/batch_test.go": {
+    "mtime": 1775235870.1214554,
+    "hash": "779b83ffbe0d50f8030c99ed87794403"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/synthesis.go": {
+    "mtime": 1777138883.7580872,
+    "hash": "b061e84bd5add7178aeb7e347ffbf782"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/autotype.go": {
+    "mtime": 1777138883.7567177,
+    "hash": "877e7ca6391e7e4a979146e2de934b79"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/paths.go": {
+    "mtime": 1777138883.7575338,
+    "hash": "cdd3e7330a83e52caa40af38df717577"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/config.go": {
+    "mtime": 1777138883.757168,
+    "hash": "bbd36652088340a864290824e09e3642"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/size_test.go": {
+    "mtime": 1777138883.7577012,
+    "hash": "f3dd904f004775dd343a655f2bc19bc3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/size.go": {
+    "mtime": 1777138883.7576132,
+    "hash": "fed6fca4d3f8d34f81a7fdd8ddaa8b94"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/message.go": {
+    "mtime": 1777138883.7573516,
+    "hash": "0c145e453735fd3d563789f1da5adb21"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/message_test.go": {
+    "mtime": 1777138883.757447,
+    "hash": "ff05d0775081cca117ba836578aed4aa"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/autotype_test.go": {
+    "mtime": 1777138883.7568154,
+    "hash": "448168fba4e994deed742336ee375e11"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/classify_test.go": {
+    "mtime": 1777138883.7570775,
+    "hash": "d353b3a5e488bb5c5307362969c63fcc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/bench_test.go": {
+    "mtime": 1777138883.7569225,
+    "hash": "dde2df9e5741bb8a2bced0a060072708"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/review/autotype/config_test.go": {
+    "mtime": 1777138883.7572496,
+    "hash": "2242c0c5e31bdc8c781f605c2adb1cdd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/skills.go": {
+    "mtime": 1774365086.8954659,
+    "hash": "529ffad7521bfa49f8e7cdc7780df59c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/skills_test.go": {
+    "mtime": 1774365086.8955793,
+    "hash": "e3fcfee464ae90d914127c7e5f7820cc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/testutil/git.go": {
+    "mtime": 1774112574.1322467,
+    "hash": "54f4e11876a0129d37f404edd589f7f1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/testutil/testutil_test.go": {
+    "mtime": 1774112574.1326118,
+    "hash": "70e50e0eb4c365b0998c47c3591f10e4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/testutil/testutil.go": {
+    "mtime": 1774112574.1324773,
+    "hash": "c592d1eee4781f8af9350836bd8c2470"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/tokens/tokens_test.go": {
+    "mtime": 1774112574.1331034,
+    "hash": "72bbe0f5c8480f806d413771e85a316c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/git/git.go": {
+    "mtime": 1778178935.0178156,
+    "hash": "020c3fd7c6cb3a0c1f4a1a303a7bb5a0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/git/git_integration_test.go": {
+    "mtime": 1773382192.9707785,
+    "hash": "4ec824b7aff386c9158ea2610c43f4be"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/git/git_test.go": {
+    "mtime": 1778178935.0180726,
+    "hash": "f648527645a1c37b438c07def62a3ba3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/git/integration_test_helpers_test.go": {
+    "mtime": 1773382192.971135,
+    "hash": "221c2917aaf3223be54241df8d432da6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/scripts/acp-agent": {
+    "mtime": 1773382192.9829552,
+    "hash": "5b62c3aa73c6c0b407075bc8c6a0ef4d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/scripts/acp-agent-codex": {
+    "mtime": 1773382192.983063,
+    "hash": "f3a71167ee6a56c54129d260b35b27de"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/scripts/install.ps1": {
+    "mtime": 1773382192.9832892,
+    "hash": "d65069e9ba9de36d1cc17ed671f30f6d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/scripts/acp-agent-gemini": {
+    "mtime": 1773382192.9831088,
+    "hash": "591320ffb7c55c5b213fd29df9f5a1e5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/scripts/acp-agent-claude": {
+    "mtime": 1773382192.9830098,
+    "hash": "44def22f5260fd45a7a664e168bf7c11"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/README.md": {
+    "mtime": 1777924697.8144565,
+    "hash": "8b05ed29bd4764b14c60af47eb299184"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/docker-compose.test.yml": {
+    "mtime": 1773382192.9553242,
+    "hash": "3fdab5de23c7fa8938b7df17dda10dbd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/AGENTS.md": {
+    "mtime": 1777612532.4935336,
+    "hash": "b6849e040223835fcc63f60d2a4cb41a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/CLAUDE.md": {
+    "mtime": 1778028819.7239258,
+    "hash": "d0c60cf9c9db5f1bbd47d4d84a35a894"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/daemon_client/oapi-codegen.yaml": {
+    "mtime": 1777547494.9580743,
+    "hash": "a74703668d8afb80cc3e6878e6343986"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/refactor.txt": {
+    "mtime": 1773382192.972385,
+    "hash": "16e3cd97ee3c861f7ad8e029dc970d88"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/dead_code.txt": {
+    "mtime": 1773382192.9722607,
+    "hash": "6c21159edad82a55741d811f71061638"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/duplication.txt": {
+    "mtime": 1773382192.9723234,
+    "hash": "419f09ff32ffcfc2d37d1698cc29420b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/complexity.txt": {
+    "mtime": 1773382192.9721987,
+    "hash": "89d59c8a3f32a856859d49fb80ab1f0a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/api_design.txt": {
+    "mtime": 1773382192.972087,
+    "hash": "7c456695b5dfc84f8cc7a00cea434f3b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/architecture.txt": {
+    "mtime": 1773382192.9721384,
+    "hash": "1e0bd459a97db25ef86b93434d5f44c7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/prompt/analyze/test_fixtures.txt": {
+    "mtime": 1773382192.9724352,
+    "hash": "136c43a9936ddc04d9bf727942a53339"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/claude/roborev-design-review-branch/SKILL.md": {
+    "mtime": 1773382192.9744399,
+    "hash": "a7258e54881adf597354361ebe8d87cf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/claude/roborev-fix/SKILL.md": {
+    "mtime": 1775433381.3106406,
+    "hash": "37889e5c93ed399ec87284486de33060"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/claude/roborev-review-branch/SKILL.md": {
+    "mtime": 1773382192.9748888,
+    "hash": "e8ca1640791ad1e4732080885cb29b83"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/claude/roborev-respond/SKILL.md": {
+    "mtime": 1773382192.9747517,
+    "hash": "1c8afd45ec88eeda6faf638699be4d8e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/claude/roborev-refine/SKILL.md": {
+    "mtime": 1775433381.3107927,
+    "hash": "39395c3307356865bbba518e28ce8788"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/claude/roborev-design-review/SKILL.md": {
+    "mtime": 1773382192.974528,
+    "hash": "3b5298417e0ec83418e6e3160d7647f8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/claude/roborev-review/SKILL.md": {
+    "mtime": 1773382192.9749873,
+    "hash": "df0ac2af7fb296b0459f815fcc9af414"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/codex/roborev-design-review-branch/SKILL.md": {
+    "mtime": 1773382192.9751933,
+    "hash": "8f3c90a98f84dd874d8c3ef954cd12d4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/codex/roborev-fix/SKILL.md": {
+    "mtime": 1775433381.311063,
+    "hash": "de6fc676a6636eb73d8926ad305bd5b8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/codex/roborev-review-branch/SKILL.md": {
+    "mtime": 1773382192.9755793,
+    "hash": "2f755e5a5f132b6d2786ca3291f32962"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/codex/roborev-respond/SKILL.md": {
+    "mtime": 1773382192.975504,
+    "hash": "a0f4018d8568622cc1c1c53c554ba50d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/codex/roborev-refine/SKILL.md": {
+    "mtime": 1775433381.3111966,
+    "hash": "27824c4c2f91758af62ab14cfb5f4568"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/codex/roborev-design-review/SKILL.md": {
+    "mtime": 1773382192.9752889,
+    "hash": "b573d9ff2e67e03074148ac1ddac4cf5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/internal/skills/codex/roborev-review/SKILL.md": {
+    "mtime": 1773382192.9756575,
+    "hash": "e2a807cbaf94d3e3f80bb1d33acc1965"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/skills/roborev-respond.md": {
+    "mtime": 1773382192.9837837,
+    "hash": "96e0ea9d9e6e58b0323198cebda0cfaa"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/skills/roborev-fix.md": {
+    "mtime": 1773382192.9837325,
+    "hash": "9de532acd23f5bbca94c1d5dc79a2abd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/skills/README.md": {
+    "mtime": 1773747592.1338751,
+    "hash": "cc7b935baef71fe4e42a6694ce37f200"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/roborev/skills/roborev-design-review.md": {
+    "mtime": 1773747592.1340086,
+    "hash": "cd7757073f4ba02f459e91dfb031a60c"
+  }
+}

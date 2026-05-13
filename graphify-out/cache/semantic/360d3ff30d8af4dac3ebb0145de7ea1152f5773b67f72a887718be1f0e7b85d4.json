@@ -1,0 +1,1 @@
+{"nodes": [{"id": "acp_client_permissions_requestpermission", "label": "RequestPermission", "file_type": "code", "source_file": "internal/agent/acp_client_permissions.go"}], "edges": [], "hyperedges": []}

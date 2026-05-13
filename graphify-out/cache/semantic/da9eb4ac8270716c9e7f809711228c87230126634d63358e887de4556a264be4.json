@@ -1,0 +1,1 @@
+{"nodes": [{"id": "tui_api_newdaemonapi", "label": "newDaemonAPI", "file_type": "code", "source_file": "cmd/roborev/tui/api.go"}], "edges": [{"source": "tui_api_newdaemonapi", "target": "daemonclient_newclientwithresponses", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/roborev/tui/api.go"}], "hyperedges": []}

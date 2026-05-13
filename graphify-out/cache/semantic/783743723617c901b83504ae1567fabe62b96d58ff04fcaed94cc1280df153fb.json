@@ -1,0 +1,1 @@
+{"nodes": [{"id": "agent_acpagent", "label": "ACPAgent", "file_type": "code", "source_file": "internal/agent/acp_validation_test.go"}], "edges": [{"source": "agent_acpagent", "target": "daemon_daemonendpoint", "relation": "references", "confidence": "AMBIGUOUS", "confidence_score": 0.5, "source_file": "internal/agent/acp_validation_test.go"}], "hyperedges": []}
